@@ -1794,42 +1794,34 @@
                 journeyTimelineBack.style.display = 'block';
             }
 
-            const scrollY = window.scrollY;
             const windowHeight = window.innerHeight;
             const rect = journeyTimeline.getBoundingClientRect();
-            const elementTop = rect.top + scrollY;
-            const triggerPoint = scrollY + windowHeight * 0.5;
 
-            if (!journeyTimelineData.hasStarted && triggerPoint >= elementTop) {
-                journeyTimelineData.hasStarted = true;
-                journeyTimelineData.startScroll = scrollY;
+            // Start opening when section is 85% from top of window, fully open when 35% from top
+            const startTrigger = windowHeight * 0.85;
+            const endTrigger = windowHeight * 0.35;
+
+            let progress = 0;
+            if (rect.top <= startTrigger) {
+                progress = Math.min(1, Math.max(0, (startTrigger - rect.top) / (startTrigger - endTrigger)));
             }
 
-            if (journeyTimelineData.hasStarted) {
-                const progress = Math.min(1, Math.max(0, (scrollY - journeyTimelineData.startScroll) / journeyTimelineData.pageRange));
-                const rotateY = 180 - (180 * progress);
+            const rotateY = 180 - (180 * progress);
 
-                journeyTimeline.style.transform = `rotateY(${rotateY}deg)`;
-                journeyTimelineBack.style.transform = `rotateY(${rotateY}deg)`;
+            journeyTimeline.style.transform = `rotateY(${rotateY}deg)`;
+            journeyTimelineBack.style.transform = `rotateY(${rotateY}deg)`;
 
-                if (rotateY > 95) {
-                    journeyTimeline.style.zIndex = '1';
-                    journeyTimelineBack.style.zIndex = '100';
-                } else {
-                    journeyTimeline.style.zIndex = '100';
-                    journeyTimelineBack.style.zIndex = '1';
-                }
-
-                if (progress >= 1) {
-                    journeyTimeline.style.overflowY = 'auto';
-                } else {
-                    journeyTimeline.style.overflowY = 'hidden';
-                }
-            } else {
-                journeyTimeline.style.transform = 'rotateY(180deg)';
-                journeyTimelineBack.style.transform = 'rotateY(180deg)';
+            if (rotateY > 95) {
                 journeyTimeline.style.zIndex = '1';
                 journeyTimelineBack.style.zIndex = '100';
+            } else {
+                journeyTimeline.style.zIndex = '100';
+                journeyTimelineBack.style.zIndex = '1';
+            }
+
+            if (progress >= 1) {
+                journeyTimeline.style.overflowY = 'auto';
+            } else {
                 journeyTimeline.style.overflowY = 'hidden';
             }
         }
