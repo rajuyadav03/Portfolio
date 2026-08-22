@@ -1505,7 +1505,21 @@ body[data-theme="dark"] .stat-number {
   .hero-badges-wrapper {
     justify-content: center;
     gap: 0.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-recruiter-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    margin: 1rem 0;
+  }
+
+  .recruiter-stat-card {
+    padding: 0.5rem 0.65rem;
+  }
+
+  .recruiter-stat-num {
+    font-size: 1.1rem;
   }
 
   .hero-status-pill {
@@ -1542,11 +1556,17 @@ body[data-theme="dark"] .stat-number {
     gap: 0.75rem;
   }
 
-  .btn-cta, .btn-cta-secondary, .btn-copy-email {
+  .btn-resume-cta, .btn-cta, .btn-cta-secondary, .btn-copy-email {
     width: 100%;
     justify-content: center;
     padding: 0.85rem 1.25rem;
     font-size: 0.95rem;
+  }
+
+  .nav-resume-btn {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.65rem;
+    min-height: 36px;
   }
 
   .hero-right {
@@ -2815,6 +2835,96 @@ body[data-theme="dark"] .map-popup-company span {
   align-items: center;
   gap: 1rem;
   margin-top: 1.5rem;
+}
+
+.btn-resume-cta {
+  padding: 0.75rem 1.4rem;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #000000;
+  background: var(--yellow);
+  border: 3px solid var(--border);
+  box-shadow: 4px 4px 0 var(--border);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-resume-cta:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--border);
+  background: var(--cyan);
+}
+
+.nav-resume-btn {
+  background: var(--yellow);
+  color: #000000;
+  border: 2px solid var(--border);
+  box-shadow: 2px 2px 0 var(--border);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.38rem 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.nav-resume-btn:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--border);
+  background: var(--cyan);
+}
+
+.hero-recruiter-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  width: 100%;
+}
+
+.recruiter-stat-card {
+  background: var(--white);
+  border: 2.5px solid var(--border);
+  box-shadow: 3px 3px 0 var(--border);
+  padding: 0.65rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition: transform 0.15s ease;
+}
+
+.recruiter-stat-card:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--border);
+}
+
+.recruiter-stat-num {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.recruiter-stat-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .btn-cta-secondary {

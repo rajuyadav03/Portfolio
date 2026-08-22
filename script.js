@@ -479,6 +479,8 @@ class TerminalResume {
         this.initGame();
         break;
       case "pdf":
+      case "resume":
+      case "cv":
         this.generatePDF();
         break;
       case "linkedin-cover":
@@ -598,9 +600,9 @@ class TerminalResume {
       this.wrapWithColor("• calc", "#98fb98") +
       "      " +
       this.wrapWithColor("Calculate mathematical expressions\n", "#ffffff") +
-      this.wrapWithColor("• pdf", "#98fb98") +
-      "       " +
-      this.wrapWithColor("Download resume as PDF\n", "#ffffff") +
+      this.wrapWithColor("• resume / pdf", "#98fb98") +
+      " " +
+      this.wrapWithColor("Download Raj's official resume PDF\n", "#ffffff") +
       this.wrapWithColor("• linkedin-cover", "#98fb98") +
       " " +
       this.wrapWithColor("Generate LinkedIn cover image\n", "#ffffff");
@@ -1367,20 +1369,28 @@ ${this.wrapWithColor("╰──────────────────�
     return current;
   }
 
-  // PDF Generation
+  // PDF Generation / Resume Download
   async generatePDF() {
     const outputElement = this.terminals[this.activeTerminal].input
       .closest(".terminal-content")
       .querySelector("[id^='output']");
-    this.printToOutput(outputElement, "Generating PDF resume...", "info");
-    // Placeholder for actual PDF generation
+    this.printToOutput(outputElement, "Preparing Raj_Yadav_Resume.pdf...", "info");
+    
     setTimeout(() => {
+      const link = document.createElement("a");
+      link.href = "Raj_Yadav_Resume.pdf";
+      link.download = "Raj_Yadav_Resume.pdf";
+      link.target = "_blank";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
       this.printToOutput(
         outputElement,
-        "PDF generation is not yet implemented.",
-        "error"
+        "✔ Download initiated for Raj_Yadav_Resume.pdf!",
+        "success"
       );
-    }, 1000);
+    }, 400);
   }
 
   // Mini-game - Snake game with p5.js
