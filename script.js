@@ -199,6 +199,9 @@ class TerminalResume {
       "skills",
       "experience",
       "education",
+      "publications",
+      "papers",
+      "research",
       "contact",
       "clear",
       "projects",
@@ -459,6 +462,11 @@ class TerminalResume {
       case "education":
         this.showEducation(outputElement);
         break;
+      case "publications":
+      case "papers":
+      case "research":
+        this.showPublications(outputElement);
+        break;
       case "skills":
         this.showSkills(outputElement);
         break;
@@ -572,6 +580,9 @@ class TerminalResume {
       this.wrapWithColor("• education", "#98fb98") +
       "  " +
       this.wrapWithColor("View my educational background\n", "#ffffff") +
+      this.wrapWithColor("• publications", "#98fb98") +
+      " " +
+      this.wrapWithColor("View published research paper in IJCRT\n", "#ffffff") +
       this.wrapWithColor("• contact", "#98fb98") +
       "    " +
       this.wrapWithColor("Get my contact information\n", "#ffffff") +
@@ -961,6 +972,29 @@ ${this.wrapWithColor("Core Concepts:", "#00ffff")}
     const skillsDiv = document.createElement("div");
     skillsDiv.innerHTML = skills;
     outputElement.appendChild(skillsDiv);
+    this.scrollToBottom(outputElement.closest(".terminal-content"));
+  }
+
+  showPublications(outputElement = this.output) {
+    const publications = `<span style="color: #ffff00; font-weight: bold;">📜 Research & Publications</span>
+
+<span style="color: #00ffff; font-weight: bold;">EduSpace: A Web-Based Classroom Rental Management Platform for Optimized Educational Infrastructure Utilization</span>
+${this.wrapWithColor("International Journal of Creative Research Thoughts (IJCRT) | Published: April 2026", "#98fb98")}
+${this.wrapWithColor("Paper ID: IJCRT2604579 | ISSN: 2320-2882 | Peer-Reviewed Journal", "#87cefa")}
+
+${this.wrapWithColor("👥 Authors:", "#ffa07a")} Sushant Sunil Kandwal, Hariom R. Shukla, Rohit R. Singh, ${this.wrapWithColor("Raj U. Yadav", "#ffff00")} (Raj Umashankar Yadav)
+
+${this.wrapWithColor("📄 Abstract & Overview:", "#00ffff")}
+EduSpace is a web-based classroom rental and management platform designed to improve educational infrastructure utilization through digital classroom discovery, availability management, booking workflows and centralized administration. The project was documented and published as a research paper in the International Journal of Creative Research Thoughts (IJCRT).
+
+${this.wrapWithColor("🔗 Access & Links:", "#00ffff")}
+• ${this.wrapWithColor("Read Research Paper (PDF):", "#ffa07a")} <a href="https://ijcrt.org/papers/IJCRT2604579.pdf" target="_blank" rel="noopener noreferrer" style="color: #98fb98; text-decoration: underline;">https://ijcrt.org/papers/IJCRT2604579.pdf</a>
+• ${this.wrapWithColor("Live EduSpace Web App:", "#ffa07a")} <a href="https://edu-space-3tqw.vercel.app/" target="_blank" rel="noopener noreferrer" style="color: #66d9ef; text-decoration: underline;">https://edu-space-3tqw.vercel.app/</a>
+• ${this.wrapWithColor("GitHub Repository:", "#ffa07a")} <a href="https://github.com/rajuyadav03/edu_space" target="_blank" rel="noopener noreferrer" style="color: #ffd93d; text-decoration: underline;">https://github.com/rajuyadav03/edu_space</a>`;
+
+    const pubDiv = document.createElement("div");
+    pubDiv.innerHTML = publications;
+    outputElement.appendChild(pubDiv);
     this.scrollToBottom(outputElement.closest(".terminal-content"));
   }
 
