@@ -2,14 +2,14 @@
 
 An interactive, neo-brutalist personal portfolio and CLI terminal built with vanilla HTML5, CSS3, and JavaScript. Zero frameworks, zero build tools, zero runtime overhead — engineered with precision, high-contrast aesthetics, and micro-animations.
 
-**Live Portfolio**: [Raj U. Yadav — Full-Stack Developer](https://rajuyadav03.github.io/)  
-**Interactive Terminal**: [Terminal Mode](https://rajuyadav03.github.io/terminal.html)
+**Live Portfolio**: [Raj U. Yadav — Full-Stack Developer](https://rajuyadav007.vercel.app/)  
+**Interactive Terminal**: [Terminal Mode](https://rajuyadav007.vercel.app/terminal.html)
 
 ---
 
 ## Overview
 
-Personal portfolio for **Raj U. Yadav**, a Full-Stack Software Developer & Electronics and Computer Science engineering graduate based in Mumbai, Maharashtra. Specializing in high-performance web applications, headless e-commerce, Shopify storefront engineering, RESTful API architecture (Node.js/Laravel), and AI vision systems (Google Gemini Vision API).
+Personal portfolio for **Raj U. Yadav**, a full-stack developer in Mumbai with a B.E. in Electronics & Computer Science. I build websites, online stores and desktop apps with React, Next.js, Node.js and MongoDB.
 
 ## Design System & Architecture
 
@@ -55,23 +55,19 @@ The palette uses CSS custom properties for light/dark theming:
 
 ## Featured Projects & Applications
 
-| Project | Category | Tech Stack | Live Demo | Repository |
+| Project | About | Tech Stack | Live Demo | Repository |
 |---|---|---|---|---|
-| **PCube NGO** | NGO & Fintech | React, Vite, Tailwind CSS v4, Framer Motion, Razorpay, EmailJS | [Live Demo](https://pcube-rho.vercel.app/) | [GitHub](https://github.com/rajuyadav03/Pcube) |
-| **ECSSA Website** | Academic Portal | MongoDB, Express.js, React, Node.js, JWT, Tailwind CSS | [Live Demo](https://ecssa-website.vercel.app/) | [GitHub](https://github.com/rajuyadav03/ECSSA-WEBSITE) |
-| **EduSpace** | EdTech & Marketplace | React, Vite, Modern CSS, REST APIs, Vercel | [Live Demo](https://edu-space-3tqw.vercel.app/) | [GitHub](https://github.com/rajuyadav03/edu_space) |
-| **Insight ERP** | Enterprise Suite | React, Node.js, Express, Database, JWT Auth, Tailwind CSS | [Live Demo](https://erp-xi-eight-30.vercel.app/login) | [GitHub](https://github.com/rajuyadav03/ERP) |
-| **MediCare** | HealthTech Portal | React, Node.js, Express, MongoDB, Tailwind CSS, REST APIs | [Live Demo](https://medicare-project-gold.vercel.app/) | [GitHub](https://github.com/rajuyadav03/medicare-project) |
-| **Red Dragon Restaurant** | Restaurant Tech | React, Node.js, Express, MySQL, REST APIs, CSS3 | [Live Demo](https://red-dragon-delta.vercel.app/) | [GitHub](https://github.com/rajuyadav03/red-dragon) |
-| **SportzVista** | Sports & Branding | React, Vite, Tailwind CSS, REST APIs, Figma | [Live Demo](https://sports-pvt.vercel.app/) | [GitHub](https://github.com/rajuyadav03/sports-pvt) |
-| **Vaidik Niramay** | Ayurveda & Health | React, Node.js, Express, MongoDB, Tailwind CSS, REST APIs | *Working On It* | *Coming Soon* |
-| **DilUzn** | Multimedia Platform | React, Vite, Node.js, Express.js, Modern CSS, Cloudinary | *Working On It* | *Coming Soon* |
-| **AI Medical Report Translator** | AI & Vision | Python, Google Gemini Vision API, OCR, NLP, React | *Working On It* | *Coming Soon* |
-| **Video AI** | Computer Vision | Python, OpenCV, Computer Vision, PyTorch, Video Analytics | *In Development* | *Coming Soon* |
-| **CuraMind** | AI Mental Health | React, Python, NLP Engine, Node.js, MongoDB, Tailwind CSS | *In Development* | *Coming Soon* |
-| **QR Code Generator** | Web Utility | JavaScript (ES6+), HTML5 Canvas, Tailwind CSS, SVG Export | [Live Demo](https://qr-code-gen-iota-roan.vercel.app/) | [GitHub](https://github.com/rajuyadav03/qr-code-gen) |
-| **VitalPulse** | Desktop App | Python, Electron, SQLite, Biometrics, Data Visualization | *Desktop Native* | [GitHub](https://github.com/rajuyadav03/vitalpulse) |
-| **FocusWall** | Desktop App | Electron, JavaScript, Node.js, Pomodoro, Desktop API | *In Development* | *Coming Soon* |
+| **PCube NGO** | Website for a sports NGO in Thane | React, TypeScript, Vite, Tailwind CSS 4, Framer Motion | [Live Demo](https://pcube-rho.vercel.app/) | [GitHub](https://github.com/rajuyadav03/Pcube) |
+| **ECSSA Website** | Group project: website for our student association | React, Tailwind CSS | [Live Demo](https://ecssa-website.vercel.app/) | [Team repo](https://github.com/Hariomshukla03/ECSSA-WEBSITE) |
+| **EduSpace** | Classroom rental website for schools and teachers | React, Vite, Tailwind CSS 4, Node.js, Express.js, MongoDB | [Live Demo](https://edu-space-3tqw.vercel.app/) | [GitHub](https://github.com/rajuyadav03/edu_space) |
+| **Insight ERP** | Front-end demo of a business dashboard | React, TypeScript, Vite, Tailwind CSS, Recharts | [Live Demo](https://erp-xi-eight-30.vercel.app/) | [GitHub](https://github.com/rajuyadav03/ERP) |
+| **MediCare** | Online medicine shop with prescription upload | React, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB | [Live Demo](https://medicare-project-gold.vercel.app/) | [GitHub](https://github.com/rajuyadav03/medicare-project) |
+| **Red Dragon Restaurant** | Online ordering for a Chinese restaurant | Next.js 14, React, MongoDB, Tailwind CSS | [Live Demo](https://red-dragon-delta.vercel.app/) | Private |
+| **SportzVista** | Website for a hockey academy in Mumbai | Next.js 16, TypeScript, React, Tailwind CSS 4 | [Live Demo](https://www.sportzvista.com) | Private |
+| **QR Code Generator** | Turns your contact details into a QR code | React, TypeScript, Vite, Tailwind CSS | [Live Demo](https://qr-code-gen-iota-roan.vercel.app/) | [GitHub](https://github.com/rajuyadav03/qr-code-gen) |
+| **VitalPulse** | Desktop app for healthy daily habits | Electron, React, SQLite, JavaScript | Desktop app | [GitHub](https://github.com/rajuyadav03/vitalpulse) |
+| **Vaidik Niramay** | Design pages for an Ayurveda clinic | HTML, Tailwind CSS | [View Design](https://vedic-tan.vercel.app/) | [GitHub](https://github.com/rajuyadav03/vedic) |
+| **FocusWall** | Shows your tasks and goals on the desktop wallpaper | Electron, React, JavaScript | Desktop app | [GitHub](https://github.com/rajuyadav03/focus-well) |
 
 ## Terminal Mode
 

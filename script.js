@@ -671,41 +671,23 @@ ${this.wrapWithColor(
 )}
 
 ${this.wrapWithColor("⚡ Experience", "#ff8c00")}
-${this.wrapWithColor(
-  "   4+ Internships & freelance builds: RESTful APIs, Shopify Liquid storefronts,",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "   headless e-commerce (React decoupled), Laravel MVC, and AI vision integrations.",
-  "#ffffff"
-)}
+${this.wrapWithColor("   Software Development Engineer at KidloLand. Before that: four internships", "#ffffff")}
+${this.wrapWithColor("   and freelance websites.", "#ffffff")}
 
 ${this.wrapWithColor("⚡ Core Stack", "#ff8c00")}
-${this.wrapWithColor(
-  "   React, Next.js, Node.js, Express.js, Laravel, PHP, Python, Tailwind CSS,",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "   MySQL, MongoDB, PostgreSQL, Razorpay, and Google Gemini Vision API.",
-  "#ffffff"
-)}
+${this.wrapWithColor("   React, Next.js, Node.js, Express.js, Laravel, Tailwind CSS, Framer Motion,", "#ffffff")}
+${this.wrapWithColor("   Shopify Liquid, MySQL and MongoDB.", "#ffffff")}
 
-${this.wrapWithColor("⚡ Proven Impact", "#ff8c00")}
-${this.wrapWithColor(
-  "   Shipped production NGO platform with Razorpay donations, real-estate AI",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "   document processor, restaurant ordering system, and AI plastic classifier.",
-  "#ffffff"
-)}
+${this.wrapWithColor("⚡ Projects", "#ff8c00")}
+${this.wrapWithColor("   A classroom rental website, an online medicine shop, a restaurant ordering", "#ffffff")}
+${this.wrapWithColor("   website and a desktop health app.", "#ffffff")}
 
 ${this.wrapWithColor(
   "╭────────────────────────────────────────────────────────────────────────╮",
   "#ff8c00"
 )}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Open to Full-Stack Software Engineering Roles! Let's connect! 🚀       ",
+      "Software Development Engineer at KidloLand. Let's connect! 🚀          ",
       "#ffffff"
     )}  ${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor(
@@ -793,98 +775,45 @@ ${this.wrapWithColor(
   showExperience(outputElement = this.output) {
     const experience = `<span style="color: #ffff00; font-weight: bold;">💼 Professional Work Experience</span>
 
+<span style="color: #00ffff;">KIDLOLAND | Software Development Engineer (SDE)</span>
+${this.wrapWithColor("Oct 2026 – Present | Mumbai, Maharashtra", "#ffffff")}
+${this.wrapWithColor("KidloLand (formerly IDZ Digital) makes learning apps and games for children.", "#98fb98")}
+
 <span style="color: #00ffff;">CLOCK SOFTWARE | Software Developer Intern</span>
 ${this.wrapWithColor("Jan 2026 – Apr 2026 | Mumbai, Maharashtra", "#ffffff")}
-${this.wrapWithColor("Headless E-commerce, Shopify Engineering & RESTful API Infrastructure", "#98fb98")}
 
-• ${this.wrapWithColor("Headless Commerce Architecture", "#ffa07a")} - ${this.wrapWithColor(
-      "Architected ShopatBMS headless e-commerce with decoupled React frontend and commerce backend.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("RESTful API Engineering", "#ffa07a")} - ${this.wrapWithColor(
-      "Engineered production-grade RESTful APIs integrated across client-facing web and mobile applications.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Shopify Storefronts", "#ffa07a")} - ${this.wrapWithColor(
-      "Developed and customized Shopify storefronts using Liquid templating, custom sections, and theme architecture.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Apple IAP Webhook APIs", "#ffa07a")} - ${this.wrapWithColor(
-      "Built webhook-driven APIs for Apple In-App Purchase to synchronize subscription and payment updates.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Retailer Tier Management", "#ffa07a")} - ${this.wrapWithColor(
-      "Implemented retailer tier management (Gold, Silver, Platinum) within the order management system.",
-      "#ffffff"
-    )}
+• ${this.wrapWithColor("Apple In-App Purchases", "#ffa07a")} - ${this.wrapWithColor("Built the backend: webhooks that update subscription, trial and payment status.", "#ffffff")}
+• ${this.wrapWithColor("ShopatBMS", "#ffa07a")} - ${this.wrapWithColor("Improved product filters and admin screens on a headless store with 300+ products.", "#ffffff")}
+• ${this.wrapWithColor("Retailer Tiers", "#ffa07a")} - ${this.wrapWithColor("Added Gold, Silver and Platinum retailer tiers to an order management system.", "#ffffff")}
+• ${this.wrapWithColor("Shopify", "#ffa07a")} - ${this.wrapWithColor("Built Shopify features and client sites.", "#ffffff")}
 
-${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor(
-      "React, Shopify Liquid, Node.js, Express.js, REST APIs, Webhooks, JavaScript ES6+, HTML5/CSS3",
-      "#87cefa"
-    )}
+${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor("Shopify Liquid, React, Node.js, REST APIs, Webhooks", "#87cefa")}
 
-<span style="color: #00ffff;">INDEPENDENT | Freelance Web Developer & Brand Consultant</span>
-${this.wrapWithColor("2024 – Present | Multiple Clients, Mumbai", "#ffffff")}
-${this.wrapWithColor("Production Web Applications, Brand Identity & Growth Systems", "#98fb98")}
+<span style="color: #00ffff;">INDEPENDENT | Freelance Full-Stack Developer & Consultant</span>
+${this.wrapWithColor("2024 – Present | Mumbai, Maharashtra", "#ffffff")}
 
-• ${this.wrapWithColor("PCube Foundation NGO Platform", "#ffa07a")} - ${this.wrapWithColor(
-      "Built and deployed full NGO website (React + Vite + Tailwind CSS v4 + Razorpay) live on Vercel.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("SportzVista Sports Platform", "#ffa07a")} - ${this.wrapWithColor(
-      "Designed complete brand identity system, component library, and full website build specification.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Brand Strategy & Playbook", "#ffa07a")} - ${this.wrapWithColor(
-      "Prepared website architecture, Meta Ads structure, and client growth playbook for Mumbai luxury brand.",
-      "#ffffff"
-    )}
+• ${this.wrapWithColor("PCube Foundation", "#ffa07a")} - ${this.wrapWithColor("Built the website for a sports NGO, with another developer.", "#ffffff")}
+• ${this.wrapWithColor("SportzVista", "#ffa07a")} - ${this.wrapWithColor("Worked on the website of a hockey academy, with another developer.", "#ffffff")}
 
-${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor(
-      "React, Vite, Tailwind CSS v4, Framer Motion, Razorpay API, EmailJS, Figma, Vercel",
-      "#87cefa"
-    )}
+${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor("React, Next.js, TypeScript, Tailwind CSS, Vercel", "#87cefa")}
 
-<span style="color: #00ffff;">PING DIGITAL BROADCAST | Campus Ambassador Intern (Google Gemini AI Trials)</span>
+<span style="color: #00ffff;">PING DIGITAL BROADCAST | Campus Ambassador Intern (Google Gemini)</span>
 ${this.wrapWithColor("Aug 2025 – Dec 2025 | Mumbai, Maharashtra", "#ffffff")}
 
-• ${this.wrapWithColor("AI Adoption Campaigns", "#ffa07a")} - ${this.wrapWithColor(
-      "Drove campus-wide adoption of Google Gemini AI through workshops, onboarding sessions, and peer outreach.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Technical Engagement", "#ffa07a")} - ${this.wrapWithColor(
-      "Guided student developers in exploring Gemini API use cases, prompt workflows, and multimodal applications.",
-      "#ffffff"
-    )}
+• ${this.wrapWithColor("Gemini Workshops", "#ffa07a")} - ${this.wrapWithColor("Ran Gemini workshops and prompt-writing sessions for students on campus.", "#ffffff")}
 
 <span style="color: #00ffff;">SHREE AGT MULTIMEDIA | Software Developer Intern</span>
 ${this.wrapWithColor("Feb 2025 – Apr 2025 | Bhayandar, Mumbai", "#ffffff")}
 
-• ${this.wrapWithColor("Real-Estate Platform UI & Backend", "#ffa07a")} - ${this.wrapWithColor(
-      "Built the UI and developed PHP/Laravel MVC backend modules for builder & contractor property listings.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("AI Document Processing API", "#ffa07a")} - ${this.wrapWithColor(
-      "Integrated AI document processing API to extract brochure specs and auto-fill BHK and property attributes.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Database Optimization", "#ffa07a")} - ${this.wrapWithColor(
-      "Managed local MySQL database environment via XAMPP, contributed to schema debugging and query optimization.",
-      "#ffffff"
-    )}
+• ${this.wrapWithColor("Real-Estate Website", "#ffa07a")} - ${this.wrapWithColor("Built Laravel and MySQL features.", "#ffffff")}
+• ${this.wrapWithColor("Brochure Upload", "#ffa07a")} - ${this.wrapWithColor("Uses AI to read property details and fill in the form.", "#ffffff")}
 
-${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor(
-      "PHP, Laravel, MySQL, XAMPP, AI Document Processing APIs, JavaScript, Bootstrap",
-      "#87cefa"
-    )}
+${this.wrapWithColor("Tech Stack:", "#00ffff")} ${this.wrapWithColor("PHP, Laravel, MySQL", "#87cefa")}
 
 <span style="color: #00ffff;">ROBOKART PVT. LTD. | Technology Trainer Intern</span>
 ${this.wrapWithColor("Dec 2024 – Jan 2025 | Mumbai, Maharashtra", "#ffffff")}
 
-• ${this.wrapWithColor("IoT & Embedded Training", "#ffa07a")} - ${this.wrapWithColor(
-      "Trained students in Arduino Uno, ESP8266, IoT sensors, AR/VR, and smart home automation builds.",
-      "#ffffff"
-    )}
+• ${this.wrapWithColor("Training", "#ffa07a")} - ${this.wrapWithColor("Trained students in Arduino Uno, ESP8266, sensors and AR/VR. Guided projects such as home automation and a digital door lock.", "#ffffff")}
 
 <span style="color: #00ffff;">INTER-COLLEGE INTERNSHIP | VLSI Design Intern</span>
 ${this.wrapWithColor("Jun 2024 – Aug 2024 | Mumbai, Maharashtra", "#ffffff")}
@@ -961,7 +890,7 @@ ${this.wrapWithColor("Databases:", "#00ffff")}
 • MySQL, MongoDB, PostgreSQL, SQLite, Prisma ORM
 
 ${this.wrapWithColor("Integrations & AI:", "#00ffff")}
-• Google Gemini Vision API, Razorpay Payment Gateway, EmailJS, Shopify APIs, OpenCV, Apple IAP Webhooks
+• Google Gemini API, Razorpay, EmailJS, Shopify APIs, OpenCV, Apple IAP Webhooks
 
 ${this.wrapWithColor("Tools & DevOps:", "#00ffff")}
 • Git, GitHub, Vercel, Docker, XAMPP, Figma, Postman, VS Code, Chrome DevTools
@@ -1050,7 +979,7 @@ ${this.wrapWithColor("📍", "#ff8c00")}  ${this.wrapWithColor(
 
 ${this.wrapWithColor("╭────────────────────────────────────────────────────────╮", "#ff8c00")}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Available for Full-Stack Developer Roles & Collaborations",
+      "Software Development Engineer at KidloLand               ",
       "#ffffff"
     )} ${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor("╰────────────────────────────────────────────────────────╯", "#ff8c00")}`;
@@ -1098,169 +1027,103 @@ ${this.wrapWithColor("╰──────────────────�
     this.projects = [
       {
         title: "PCube NGO",
-        description: "Production NGO platform featuring live Razorpay donation checkout, EmailJS contact inquiries, and animated React UI.",
+        description: "Website for PCube Foundation that shows its programs, impact and ways to help. Built with one other developer.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Vite", "Tailwind CSS v4", "Framer Motion", "Razorpay", "EmailJS"],
+        technologies: ["React", "TypeScript", "Vite", "Tailwind CSS 4", "Framer Motion"],
         demo: "https://pcube-rho.vercel.app/",
         repo: "https://github.com/rajuyadav03/Pcube",
       },
       {
-        title: "ECSSA Department Website",
-        description: "Official departmental portal for Shree LR Tiwari College of Engineering with event management, notices, and secure auth.",
+        title: "ECSSA Website",
+        description: "Website for the Electronics & Computer Science Students Association at my college. Made with classmates.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["MongoDB", "Express.js", "React", "Node.js", "JWT Auth", "Tailwind CSS"],
+        technologies: ["React", "Tailwind CSS"],
         demo: "https://ecssa-website.vercel.app/",
-        repo: "https://github.com/rajuyadav03/ECSSA-WEBSITE",
+        repo: "https://github.com/Hariomshukla03/ECSSA-WEBSITE",
       },
       {
         title: "EduSpace",
-        description: "Rental marketplace connecting schools and colleges with teachers to book classrooms, labs, and halls during holidays.",
+        description: "Schools list empty classrooms, labs and halls. Teachers pick a space and a date, and send a booking request.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Vite", "Modern CSS", "REST APIs", "Vercel"],
+        technologies: ["React", "Vite", "Tailwind CSS 4", "Node.js", "Express.js", "MongoDB"],
         demo: "https://edu-space-3tqw.vercel.app/",
         repo: "https://github.com/rajuyadav03/edu_space",
       },
       {
         title: "Insight ERP",
-        description: "Full-stack enterprise resource planning platform featuring multi-role authentication, workforce management, and analytics dashboards.",
+        description: "Demo with sample data. It has no server, and changes are saved in your browser.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Node.js", "Express.js", "Database", "JWT Auth", "Tailwind CSS"],
-        demo: "https://erp-xi-eight-30.vercel.app/login",
+        technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts"],
+        demo: "https://erp-xi-eight-30.vercel.app/",
         repo: "https://github.com/rajuyadav03/ERP",
       },
       {
-        title: "MediCare Platform",
-        description: "Comprehensive health management and doctor appointment scheduling portal with real-time specialist booking pipelines.",
+        title: "MediCare",
+        description: "Search medicines by name, brand or category, add them to a cart and place an order.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
+        technologies: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
         demo: "https://medicare-project-gold.vercel.app/",
         repo: "https://github.com/rajuyadav03/medicare-project",
       },
       {
-        title: "Red Dragon Restaurant Platform",
-        description: "Full-stack restaurant operations platform supporting table-based QR ordering, takeout workflows, and real-time item availability manager.",
+        title: "Red Dragon Restaurant",
+        description: "Ordering website for a Chinese restaurant in Mira Road, with a menu, cart and checkout.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Node.js", "Express.js", "MySQL", "REST APIs", "CSS3"],
+        technologies: ["Next.js 14", "React", "MongoDB", "Tailwind CSS"],
         demo: "https://red-dragon-delta.vercel.app/",
-        repo: "https://github.com/rajuyadav03/red-dragon",
-      },
-      {
-        title: "SportzVista Sports Platform",
-        description: "Modern sports foundation web platform and digital identity system for athletic program showcases, trial signups, and athlete portfolios.",
-        image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Vite", "Tailwind CSS", "REST APIs", "Figma"],
-        demo: "https://sports-pvt.vercel.app/",
-        repo: "https://github.com/rajuyadav03/sports-pvt",
-      },
-      {
-        title: "Vaidik Niramay",
-        description: "Ayurvedic wellness and healthcare platform featuring herbal medicine cataloging, dynamic wellness consultations, and dosage schedules.",
-        image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "REST APIs"],
-        demo: null,
         repo: null,
-        status: "Working On It · Coming Soon"
       },
       {
-        title: "DilUzn",
-        description: "Interactive full-stack multimedia digital platform for creative portfolios, rich visual showcases, and interactive audio/visual storytelling.",
+        title: "SportzVista",
+        description: "Pages for programs, schools, photos and contact. Built with one other developer.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Vite", "Node.js", "Express.js", "Modern CSS", "Cloudinary"],
-        demo: null,
+        technologies: ["Next.js 16", "TypeScript", "React", "Tailwind CSS 4"],
+        demo: "https://www.sportzvista.com",
         repo: null,
-        status: "Working On It · Coming Soon"
-      },
-      {
-        title: "AI Medical Report Translator",
-        description: "Intelligent healthcare AI platform using Google Gemini Vision API and NLP to simplify complex diagnostic reports for patients.",
-        image: "image/raj-yadav.jpeg",
-        technologies: ["Python", "Gemini Vision API", "OCR", "NLP", "React", "FastAPI"],
-        demo: null,
-        repo: null,
-        status: "Working On It · Coming Soon"
-      },
-      {
-        title: "Video AI",
-        description: "Computer vision and deep learning framework for real-time video analytics, object classification, motion detection, and indexing.",
-        image: "image/raj-yadav.jpeg",
-        technologies: ["Python", "OpenCV", "Computer Vision", "PyTorch", "Video Analytics"],
-        demo: null,
-        repo: null,
-        status: "In Development · Coming Soon"
-      },
-      {
-        title: "CuraMind",
-        description: "AI-driven mental health support platform with empathetic conversational assistance, sentiment trend analytics, and mood tracking.",
-        image: "image/raj-yadav.jpeg",
-        technologies: ["React", "Python", "NLP Engine", "Node.js", "MongoDB", "Tailwind CSS"],
-        demo: null,
-        repo: null,
-        status: "In Development · Coming Soon"
       },
       {
         title: "QR Code Generator",
-        description: "Interactive client-side custom QR code generator with real-time styling, custom logo embedding, and high-resolution export formats.",
+        description: "Fill in your name, phone, email and social links. Anyone who scans the code can save you as a contact.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["JavaScript (ES6+)", "Canvas API", "Tailwind CSS", "SVG Export", "Vite"],
+        technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
         demo: "https://qr-code-gen-iota-roan.vercel.app/",
         repo: "https://github.com/rajuyadav03/qr-code-gen",
       },
       {
-        title: "VitalPulse (Desktop App)",
-        description: "Cross-platform desktop application for continuous vital metrics tracking, biometric charts, and health pattern analysis.",
+        title: "VitalPulse",
+        description: "Desktop app for Windows, Mac and Linux. Data is saved on your computer in SQLite.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["Python", "Electron", "Data Viz", "SQLite", "Biometrics"],
+        technologies: ["Electron", "React", "SQLite", "JavaScript"],
         demo: null,
-        isDesktop: true,
         repo: "https://github.com/rajuyadav03/vitalpulse",
       },
       {
-        title: "FocusWall (Desktop App)",
-        description: "Native desktop productivity powerhouse featuring Pomodoro interval workflows, distraction-blocking rules, and weekly focus analytics.",
+        title: "Vaidik Niramay",
+        description: "Page designs for a clinic website: landing page, shop, courses and dashboards. Design only, with no server or login.",
         image: "image/raj-yadav.jpeg",
-        technologies: ["Electron", "JavaScript", "Node.js", "Desktop API", "Pomodoro"],
+        technologies: ["HTML", "Tailwind CSS"],
+        demo: "https://vedic-tan.vercel.app/",
+        demoLabel: "View Design",
+        repo: "https://github.com/rajuyadav03/vedic",
+      },
+      {
+        title: "FocusWall",
+        description: "Early version of a desktop app that draws today's tasks, your goals and your streaks on the wallpaper.",
+        image: "image/raj-yadav.jpeg",
+        technologies: ["Electron", "React", "JavaScript"],
         demo: null,
-        isDesktop: true,
-        repo: null,
-        status: "In Development · Coming Soon"
+        repo: "https://github.com/rajuyadav03/focus-well",
       }
     ];
   }
 
   loadSkills() {
     this.skills = {
-      Frontend: {
-        "ReactJS / Next.js": 94,
-        "Tailwind CSS v4": 96,
-        "Shopify Liquid": 88,
-        "Framer Motion": 88,
-        "HTML5 / CSS3 / Responsive UI": 98,
-      },
-      Backend: {
-        "Node.js / Express.js": 92,
-        "Laravel / PHP MVC": 90,
-        "REST API Architecture": 95,
-        "Webhooks & Payment Integrations": 90,
-      },
-      Databases: {
-        "MySQL": 92,
-        "MongoDB": 90,
-        "PostgreSQL": 85,
-        "Prisma ORM": 86,
-      },
-      "AI & Integrations": {
-        "Google Gemini Vision API": 92,
-        "Razorpay Gateway": 95,
-        "EmailJS": 92,
-        "OpenCV / Computer Vision": 82,
-      },
-      Languages: {
-        "JavaScript (ES6+)": 96,
-        "Python": 92,
-        "PHP": 90,
-        "SQL": 92,
-        "C++ / C": 84,
-      }
+      Frontend: ["ReactJS", "Next.js", "Tailwind CSS v4", "Shopify Liquid", "Framer Motion", "HTML5", "CSS3", "Responsive UI"],
+      Backend: ["Node.js", "Express.js", "Laravel", "PHP MVC", "REST APIs", "Webhooks"],
+      Databases: ["MySQL", "MongoDB", "PostgreSQL", "SQLite", "Prisma ORM"],
+      "AI & Integrations": ["Google Gemini API", "Razorpay", "EmailJS", "OpenCV"],
+      Languages: ["JavaScript (ES6+)", "Python", "PHP", "SQL", "C++", "C"],
     };
   }
 
@@ -1271,25 +1134,21 @@ ${this.wrapWithColor("╰──────────────────�
         contents: {
           "profile.txt": { type: "file", content: "Raj U. Yadav | Full-Stack Software Developer | Mumbai, Maharashtra" },
           "education.txt": { type: "file", content: "Bachelor of Engineering in Electronics & Computer Science | Shree L. R. Tiwari College of Engineering (Mumbai University) | 2022 - 2026 (Completed)" },
-          "skills.md": { type: "file", content: "# Technical Skills\n- Frontend: ReactJS, Next.js, Tailwind CSS v4, Shopify Liquid, Framer Motion\n- Backend: Node.js, Express.js, Laravel, PHP MVC, REST APIs\n- Databases: MySQL, MongoDB, PostgreSQL, SQLite, Prisma\n- AI: Google Gemini Vision API, OpenCV\n- Integrations: Razorpay, EmailJS, Apple IAP" },
+          "skills.md": { type: "file", content: "# Technical Skills\n- Frontend: ReactJS, Next.js, Tailwind CSS v4, Shopify Liquid, Framer Motion\n- Backend: Node.js, Express.js, Laravel, PHP MVC, REST APIs\n- Databases: MySQL, MongoDB, PostgreSQL, SQLite, Prisma\n- AI: Google Gemini API, OpenCV\n- Integrations: Razorpay, EmailJS, Apple IAP" },
           projects: {
             type: "directory",
             contents: {
-              "pcube-ngo.md": { type: "file", content: "PCube NGO Platform: NGO Platform & Razorpay Payments (React, Vite, Tailwind CSS v4)" },
-              "ecssa-website.md": { type: "file", content: "ECSSA Official Website: Academic Council Portal (React, Node, Express, MongoDB)" },
-              "eduspace.md": { type: "file", content: "EduSpace: Space Rental Platform for Schools & Teachers (React, Vite, REST APIs)" },
-              "insight-erp.md": { type: "file", content: "Insight ERP System: Enterprise Resource Planning (React, Node, Express, JWT)" },
-              "medicare.md": { type: "file", content: "MediCare: Doctor Appointment & Healthcare Management Portal (React, Node, MongoDB)" },
-              "red-dragon.md": { type: "file", content: "Red Dragon Restaurant Platform: QR Table Ordering & Admin (React, Node, MySQL)" },
-              "sportzvista.md": { type: "file", content: "SportzVista: Sports Foundation & Brand Identity Platform (React, Vite, Tailwind)" },
-              "vaidik-niramay.md": { type: "file", content: "Vaidik Niramay: Ayurvedic Healthcare & Wellness Platform (Status: Working On It)" },
-              "diluzn.md": { type: "file", content: "DilUzn: Creative Digital Experiences & Multimedia Platform (Status: Working On It)" },
-              "ai-medical-report.md": { type: "file", content: "AI Medical Report Translator: Vision & NLP-Powered Explainer (Status: Working On It)" },
-              "video-ai.md": { type: "file", content: "Video AI: Computer Vision & Real-Time Video Analytics Engine (Status: In Development)" },
-              "curamind.md": { type: "file", content: "CuraMind: AI Mental Health Companion & Mood Analytics (Status: In Development)" },
-              "qr-code-gen.md": { type: "file", content: "QR Code Generator: Interactive Custom QR Exporter (JavaScript, Canvas API)" },
-              "vitalpulse.md": { type: "file", content: "VitalPulse: Biometric & Vital Metrics Desktop System (Python, SQLite, Desktop Native)" },
-              "focuswall.md": { type: "file", content: "FocusWall: Deep Work Productivity Desktop App (Status: In Development)" },
+              "pcube-ngo.md": { type: "file", content: "PCube NGO: Website for a sports NGO in Thane (React, TypeScript, Vite, Tailwind CSS 4, Framer Motion)" },
+              "ecssa-website.md": { type: "file", content: "ECSSA Website: Group project: website for our student association (React, Tailwind CSS)" },
+              "eduspace.md": { type: "file", content: "EduSpace: Classroom rental website for schools and teachers (React, Vite, Tailwind CSS 4, Node.js, Express.js, MongoDB)" },
+              "insight-erp.md": { type: "file", content: "Insight ERP: Front-end demo of a business dashboard (React, TypeScript, Vite, Tailwind CSS, Recharts)" },
+              "medicare.md": { type: "file", content: "MediCare: Online medicine shop with prescription upload (React, TypeScript, Tailwind CSS, Node.js, Express.js, MongoDB)" },
+              "red-dragon.md": { type: "file", content: "Red Dragon Restaurant: Online ordering for a Chinese restaurant (Next.js 14, React, MongoDB, Tailwind CSS)" },
+              "sportzvista.md": { type: "file", content: "SportzVista: Website for a hockey academy in Mumbai (Next.js 16, TypeScript, React, Tailwind CSS 4)" },
+              "qr-code-gen.md": { type: "file", content: "QR Code Generator: Turns your contact details into a QR code (React, TypeScript, Vite, Tailwind CSS)" },
+              "vitalpulse.md": { type: "file", content: "VitalPulse: Desktop app for healthy daily habits (Electron, React, SQLite, JavaScript)" },
+              "vaidik-niramay.md": { type: "file", content: "Vaidik Niramay: Design pages for an Ayurveda clinic (HTML, Tailwind CSS)" },
+              "focuswall.md": { type: "file", content: "FocusWall: Shows your tasks and goals on the desktop wallpaper (Electron, React, JavaScript)" },
             },
           },
         },
@@ -1340,15 +1199,21 @@ ${this.wrapWithColor("╰──────────────────�
             ${
               project.demo
                 ? `<a href="${project.demo}" class="project-link" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Live Demo
+                    <i class="fas fa-external-link-alt"></i> ${project.demoLabel || "Live Demo"}
                   </a>`
                 : `<span class="project-link" style="opacity: 0.85; cursor: default;">
                     <i class="fas fa-desktop"></i> Desktop App
                   </span>`
             }
-            <a href="${project.repo}" class="project-link" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github"></i> GitHub Repo
-            </a>
+            ${
+              project.repo
+                ? `<a href="${project.repo}" class="project-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> GitHub Repo
+                  </a>`
+                : `<span class="project-link" style="opacity: 0.85; cursor: default;">
+                    <i class="fas fa-lock"></i> Code is private
+                  </span>`
+            }
           </div>
         </div>
       </div>
@@ -1366,22 +1231,8 @@ ${this.wrapWithColor("╰──────────────────�
         ([category, skills]) => `
       <div class="skill-category">
         <h3 class="skill-category-title">${category}</h3>
-        <div class="skill-bars">
-          ${Object.entries(skills)
-            .map(
-              ([skill, level]) => `
-            <div class="skill-item">
-              <div class="skill-info">
-                <span class="skill-name">${skill}</span>
-                <span class="skill-level">${level}%</span>
-              </div>
-              <div class="skill-progress">
-                <div class="skill-progress-bar" style="width: ${level}%"></div>
-              </div>
-            </div>
-          `
-            )
-            .join("")}
+        <div class="project-tech">
+          ${skills.map((skill) => `<span class="tech-tag">${skill}</span>`).join("")}
         </div>
       </div>
     `

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rajuyadav03.github.io/sitemap.xml
+Sitemap: https://rajuyadav007.vercel.app/sitemap.xml

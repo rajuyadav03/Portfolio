@@ -680,6 +680,12 @@ const locations = [
         companies: [
             {
                 city: 'Mumbai',
+                company: 'KidloLand',
+                period: 'Oct 2026 – Present',
+                role: 'Software Development Engineer (SDE)'
+            },
+            {
+                city: 'Mumbai',
                 company: 'Clock Software',
                 period: 'Jan 2026 – Apr 2026',
                 role: 'Software Developer Intern'
@@ -956,219 +962,149 @@ filterButtons.forEach(button => {
 const projectData = {
     pcube: {
         title: "PCube NGO",
-        tagline: "Live on Vercel | React · Vite · Tailwind CSS v4 · Framer Motion · Razorpay · EmailJS",
-        overview: "A production-grade, highly responsive platform engineered for PCube Foundation NGO to share humanitarian initiatives, facilitate transparent donation collection, and manage volunteer onboarding.",
+        tagline: "Website for a sports NGO in Thane",
+        overview: "Website for PCube Foundation that shows its programs, impact and ways to help. Built with one other developer.",
         highlights: [
-            "Engineered seamless Razorpay payment gateway checkout for transparent donations and automated donor receipts.",
-            "Configured dynamic EmailJS integration for real-time contact and volunteer application management.",
-            "Implemented buttery-smooth, accessible micro-animations with Framer Motion.",
-            "Audited with Google Lighthouse: achieved 95+ scores in Performance, SEO, and Accessibility."
+            "10 pages, including Programs, Impact, Donate, Sponsors and Get Involved",
+            "Donation, contact, volunteer and sponsor forms are designed. Payments and emails are not connected yet"
         ],
-        tech: ["ReactJS", "Vite", "Tailwind CSS v4", "Framer Motion", "Razorpay", "EmailJS", "Vercel"],
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS 4", "Framer Motion"],
         liveUrl: "https://pcube-rho.vercel.app/",
         repoUrl: "https://github.com/rajuyadav03/Pcube"
     },
     ecssa: {
         title: "ECSSA Website",
-        tagline: "Departmental Web Portal (MongoDB · Express.js · React · Node.js)",
-        overview: "The official digital portal for the Electronics & Computer Science Department at Shree LR Tiwari College of Engineering, serving hundreds of students and faculty members.",
+        tagline: "Group project: website for our student association",
+        overview: "Website for the Electronics & Computer Science Students Association at my college. Made with classmates.",
         highlights: [
-            "Engineered departmental event scheduling, workshop registrations, and real-time notification feeds.",
-            "Built secure administrative panel for faculty coordinators to manage announcements and student submissions.",
-            "Deployed resilient MERN stack architecture with high data consistency and responsive design."
+            "Pages for events, announcements and contact",
+            "Sign-up forms for 4 college events, now closed"
         ],
-        tech: ["MongoDB", "Express.js", "ReactJS", "Node.js", "JWT Auth", "REST APIs", "Tailwind CSS"],
+        tech: ["React", "Tailwind CSS"],
         liveUrl: "https://ecssa-website.vercel.app/",
-        repoUrl: "https://github.com/rajuyadav03/ECSSA-WEBSITE"
+        repoUrl: "https://github.com/Hariomshukla03/ECSSA-WEBSITE"
     },
     eduspace: {
         title: "EduSpace",
-        tagline: "Live on Vercel | School & College Space Rental Platform (React · Vite · REST APIs)",
-        overview: "A dedicated rental marketplace connecting schools, colleges, and educational institutes with tutors and trainers to book classrooms, labs, and halls during weekends and holidays for tuition, training, and events.",
+        tagline: "Classroom rental website for schools and teachers",
+        overview: "Schools list empty classrooms, labs and halls. Teachers pick a space and a date, and send a booking request.",
         highlights: [
-            "Developed institutional space inventory management for classroom listings, hourly pricing, and booking approvals.",
-            "Built teacher and trainer reservation workflows with date/slot pickers and real-time venue availability.",
-            "Implemented responsive React + Vite application architecture optimized for seamless discovery and bookings."
+            "Separate dashboards for teachers, schools and admins",
+            "Full-day or half-day booking, which the school approves or rejects",
+            "Map view and photo upload for listings"
         ],
-        tech: ["ReactJS", "Vite", "Modern CSS", "REST APIs", "Vercel", "Marketplace Engine"],
+        tech: ["React", "Vite", "Tailwind CSS 4", "Node.js", "Express.js", "MongoDB"],
         liveUrl: "https://edu-space-3tqw.vercel.app/",
         repoUrl: "https://github.com/rajuyadav03/edu_space"
     },
     erp: {
         title: "Insight ERP",
-        tagline: "Live on Vercel | Full-Stack Enterprise Software Suite (React · Node.js · Express)",
-        overview: "A cloud-native Enterprise Resource Planning suite designed for businesses to manage workforce records, supply inventory, operational transactions, and administrative oversight from a single unified hub.",
+        tagline: "Front-end demo of a business dashboard",
+        overview: "Demo with sample data. It has no server, and changes are saved in your browser.",
         highlights: [
-            "Engineered multi-tier JWT authentication with granular role-based permissions (Admin, Manager, Staff).",
-            "Constructed interactive operations dashboards for monitoring real-time employee data and stock movements.",
-            "Designed high-performance backend architecture ensuring sub-50ms database response under concurrent load."
+            "11 screens, including products, inventory, sales, HR, accounting and reports",
+            "Demo login for Admin, Manager and Employee, who see different screens",
+            "Add and edit records, with charts for the results"
         ],
-        tech: ["ReactJS", "Node.js", "Express.js", "REST APIs", "JWT Auth", "Tailwind CSS", "Vercel"],
-        liveUrl: "https://erp-xi-eight-30.vercel.app/login",
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "Recharts"],
+        liveUrl: "https://erp-xi-eight-30.vercel.app/",
         repoUrl: "https://github.com/rajuyadav03/ERP"
     },
     medicare: {
         title: "MediCare",
-        tagline: "Live on Vercel | Doctor Appointment & Healthcare Portal (React · Node.js · MongoDB)",
-        overview: "A comprehensive health management and clinic booking portal enabling patients to browse specialized physicians, book calendar appointments, and review clinical histories securely.",
+        tagline: "Online medicine shop with prescription upload",
+        overview: "Search medicines by name, brand or category, add them to a cart and place an order.",
         highlights: [
-            "Implemented dynamic doctor schedule availability calendar and instant appointment reservation pipelines.",
-            "Created personalized patient portal for managing prescription history, visit statuses, and specialist profiles.",
-            "Built administrative moderation dashboard for clinic coordinators to manage departments and doctor shifts."
+            "Asks for a prescription when a medicine needs one",
+            "Admin page to manage orders and products"
         ],
-        tech: ["ReactJS", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS", "Vercel"],
+        tech: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
         liveUrl: "https://medicare-project-gold.vercel.app/",
         repoUrl: "https://github.com/rajuyadav03/medicare-project"
     },
     reddragon: {
         title: "Red Dragon Restaurant",
-        tagline: "Live on Vercel | Full-Stack Restaurant Tech (React · Node.js · MySQL · REST APIs)",
-        overview: "An integrated restaurant management and ordering solution supporting table-based dine-in ordering, takeaway orders, and real-time administrative operations.",
+        tagline: "Online ordering for a Chinese restaurant",
+        overview: "Ordering website for a Chinese restaurant in Mira Road, with a menu, cart and checkout.",
         highlights: [
-            "Supported table-based ordering workflows with digital QR menus and real-time total calculation.",
-            "Constructed an administrative dashboard for updating menu items, daily specials, and category stock.",
-            "Designed high-performance MySQL relational schema ensuring sub-50ms query response times under peak load."
+            "Checkout for dine-in, takeaway and delivery orders",
+            "Order tracking page, from \"Order Placed\" to \"Delivered\"",
+            "Admin panel for dishes, categories, orders and restaurant details"
         ],
-        tech: ["ReactJS", "Node.js", "Express.js", "MySQL", "REST APIs", "CSS3", "Vercel"],
+        tech: ["Next.js 14", "React", "MongoDB", "Tailwind CSS"],
         liveUrl: "https://red-dragon-delta.vercel.app/",
-        repoUrl: "https://github.com/rajuyadav03/red-dragon"
+        repoUrl: null,
+        statusBadge: "Code is private",
+        statusIcon: "fa-lock"
     },
     sportzvista: {
         title: "SportzVista",
-        tagline: "Live on Vercel | Sports Institution & Brand System (React · Vite · Tailwind CSS · Figma)",
-        overview: "A modern sports foundation web platform and digital identity system designed to showcase training programs, athletic accomplishments, tournament schedules, and athlete registration.",
+        tagline: "Website for a hockey academy in Mumbai",
+        overview: "Pages for programs, schools, photos and contact. Built with one other developer.",
         highlights: [
-            "Designed complete design system, typography guidelines, and responsive UI components.",
-            "Implemented registration flows for athletic trials, clinics, and competitive tournaments.",
-            "Engineered clean code architecture prioritizing long-term maintainability and high SEO reach."
+            "I built the contact form API and the photo gallery with its admin page",
+            "I redesigned the For Schools page and added dark mode",
+            "I worked on page speed and the loading animation"
         ],
-        tech: ["ReactJS", "Vite", "Tailwind CSS", "REST APIs", "Figma Design", "Vercel"],
-        liveUrl: "https://sports-pvt.vercel.app/",
-        repoUrl: "https://github.com/rajuyadav03/sports-pvt"
-    },
-    vaidik: {
-        title: "Vaidik Niramay",
-        tagline: "Full-Stack Web App | Ayurvedic Healthcare & Wellness Platform (React · Node · MongoDB)",
-        overview: "A comprehensive holistic wellness platform offering botanical medicine cataloging, dynamic health consultations, dosage guidance, and an Ayurvedic knowledge base.",
-        highlights: [
-            "Engineered structured herbal formulation database with symptom-guided recommendation filters.",
-            "Built practitioner consultation booking pipelines and personalized patient inquiry workflows.",
-            "Designed high-efficiency REST APIs and responsive UI with SEO-optimized content rendering."
-        ],
-        tech: ["ReactJS", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "REST APIs"],
-        liveUrl: null,
+        tech: ["Next.js 16", "TypeScript", "React", "Tailwind CSS 4"],
+        liveUrl: "https://www.sportzvista.com",
         repoUrl: null,
-        statusBadge: "Working On It · Coming Soon",
-        statusBg: "#fff3bf",
-        statusColor: "#744210"
-    },
-    diluzn: {
-        title: "DilUzn",
-        tagline: "Full-Stack Web Platform | Multimedia & Creative Digital Experiences (React · Vite · Node)",
-        overview: "An interactive full-stack web platform built for multimedia content distribution, creative showcase portfolios, and immersive visual storytelling.",
-        highlights: [
-            "Engineered responsive multimedia gallery with dynamic audio/visual streaming optimization.",
-            "Created custom interactive CSS animations and canvas effects delivering an engaging creative experience.",
-            "Built secure CMS backend for smooth content updates and real-time metadata indexing."
-        ],
-        tech: ["ReactJS", "Vite", "Node.js", "Express.js", "Modern CSS", "Cloudinary"],
-        liveUrl: null,
-        repoUrl: null,
-        statusBadge: "Working On It · Coming Soon",
-        statusBg: "#fff3bf",
-        statusColor: "#744210"
-    },
-    aimedical: {
-        title: "AI Medical Report Translator",
-        tagline: "AI & Computer Vision | Vision & NLP Diagnostic Report Explainer (Python · Gemini Vision)",
-        overview: "An intelligent healthcare AI system that processes complex clinical lab reports, diagnostic scans, and medical PDFs to translate technical terminology into clear, patient-friendly explanations.",
-        highlights: [
-            "Integrated Google Gemini Vision API and OCR pipelines for multi-format medical scan and PDF extraction.",
-            "Architected multi-lingual simplification engine transforming dense jargon into clear summaries.",
-            "Implemented contextual risk indicator flags and structured question generation for doctor visits."
-        ],
-        tech: ["Python", "Google Gemini Vision API", "OCR", "NLP Engine", "ReactJS", "FastAPI"],
-        liveUrl: null,
-        repoUrl: null,
-        statusBadge: "Working On It · Coming Soon",
-        statusBg: "#fff3bf",
-        statusColor: "#744210"
-    },
-    videoai: {
-        title: "Video AI",
-        tagline: "Computer Vision & AI | Real-Time Video Analytics & Object Tracking (Python · OpenCV)",
-        overview: "A deep-learning computer vision framework engineered for real-time video stream analysis, automated object classification, motion boundary detection, and temporal event indexing.",
-        highlights: [
-            "Engineered real-time frame processing pipelines with OpenCV and deep learning inference models.",
-            "Implemented automated multi-object tracking, spatial boundary detection, and motion triggers.",
-            "Built responsive analytical dashboard visualizing frame-by-frame event timeline metrics."
-        ],
-        tech: ["Python", "OpenCV", "Computer Vision", "PyTorch", "Video Analytics", "REST APIs"],
-        liveUrl: null,
-        repoUrl: null,
-        statusBadge: "In Development · Coming Soon",
-        statusBg: "#fce7f3",
-        statusColor: "#9d174d"
-    },
-    curamind: {
-        title: "CuraMind",
-        tagline: "AI & Full-Stack | AI Mental Health Companion & Mood Analytics (React · Python · NLP)",
-        overview: "An AI-driven mental health support platform providing intelligent empathetic conversational assistance, daily mood journaling, sentiment trend analysis, and guided mindfulness tools.",
-        highlights: [
-            "Integrated natural language processing algorithms for real-time sentiment analysis and crisis detection.",
-            "Built secure private journaling system with interactive weekly emotional wellness heatmap tracking.",
-            "Designed soothing neo-brutalist user interface with high accessibility and privacy-first protocols."
-        ],
-        tech: ["ReactJS", "Python", "NLP Engine", "Node.js", "MongoDB", "Tailwind CSS"],
-        liveUrl: null,
-        repoUrl: null,
-        statusBadge: "In Development · Coming Soon",
-        statusBg: "#fce7f3",
-        statusColor: "#9d174d"
+        statusBadge: "Code is private",
+        statusIcon: "fa-lock"
     },
     qrcode: {
         title: "QR Code Generator",
-        tagline: "Live on Vercel | High-Speed Custom QR Generator (JavaScript · Canvas API · Tailwind)",
-        overview: "A client-side utility for creating customizable QR codes with color palettes, custom center logo embedding, precision margin controls, and high-res vector and raster export formats.",
+        tagline: "Turns your contact details into a QR code",
+        overview: "Fill in your name, phone, email and social links. Anyone who scans the code can save you as a contact.",
         highlights: [
-            "Engineered real-time Canvas rendering pipeline with instant visual feedback upon parameter changes.",
-            "Supported high-resolution PNG, SVG, and PDF download formats with configurable error correction.",
-            "Optimized for zero server dependencies with 100% client-side cryptographic and canvas generation."
+            "Download the code as a PNG image",
+            "Runs in the browser, with no server"
         ],
-        tech: ["JavaScript (ES6+)", "HTML5 Canvas API", "Tailwind CSS", "SVG Export", "Vite", "Vercel"],
+        tech: ["React", "TypeScript", "Vite", "Tailwind CSS"],
         liveUrl: "https://qr-code-gen-iota-roan.vercel.app/",
         repoUrl: "https://github.com/rajuyadav03/qr-code-gen"
     },
     vitalpulse: {
         title: "VitalPulse",
-        tagline: "Desktop Application | Health Monitoring & Vital Metrics System (Python · SQLite)",
-        overview: "A cross-platform native desktop application built for continuous vital metrics tracking, biometric data visualization, and health pattern analysis with offline-first data storage.",
+        tagline: "Desktop app for healthy daily habits",
+        overview: "Desktop app for Windows, Mac and Linux. Data is saved on your computer in SQLite.",
         highlights: [
-            "Architected desktop UI with real-time biometric charts, pulse trends, and automated health threshold alerts.",
-            "Implemented local encrypted SQLite database ensuring complete patient privacy and offline reliability.",
-            "Packaged as a native cross-platform application with system-tray background monitoring."
+            "Reminders for water, stretching, eye rest, meals and sleep",
+            "Daily goals, habit tracking, a health score and a focus timer",
+            "Makes a daily routine from a short setup form",
+            "Installers are on GitHub"
         ],
-        tech: ["Python", "Electron", "Data Visualization", "SQLite", "Desktop Native", "Biometrics"],
+        tech: ["Electron", "React", "SQLite", "JavaScript"],
         isDesktop: true,
         liveUrl: null,
         repoUrl: "https://github.com/rajuyadav03/vitalpulse"
     },
+    vaidik: {
+        title: "Vaidik Niramay",
+        tagline: "Design pages for an Ayurveda clinic",
+        overview: "Page designs for a clinic website: landing page, shop, courses and dashboards. Design only, with no server or login.",
+        highlights: [
+            "8 screens and a start page",
+            "Works on phone and desktop",
+            "Based on screens made with Google Stitch"
+        ],
+        tech: ["HTML", "Tailwind CSS"],
+        liveUrl: "https://vedic-tan.vercel.app/",
+        liveLabel: "View Design",
+        repoUrl: "https://github.com/rajuyadav03/vedic"
+    },
     focuswall: {
         title: "FocusWall",
-        tagline: "Desktop Application | Productivity & Distraction Blocker (Electron · Node.js)",
-        overview: "A native desktop productivity application engineered to maintain deep work states with Pomodoro interval workflows, distraction-blocking rules, and weekly focus analytics.",
+        tagline: "Shows your tasks and goals on the desktop wallpaper",
+        overview: "Early version of a desktop app that draws today's tasks, your goals and your streaks on the wallpaper.",
         highlights: [
-            "Developed native distraction-blocking engine with customizable focus session timers and ambient soundscapes.",
-            "Built daily and weekly focus score analytics with visual heatmap trackers.",
-            "Engineered as a lightweight background daemon with minimal CPU and memory footprint."
+            "The wallpaper updates when you change a task or goal",
+            "Runs in the system tray"
         ],
-        tech: ["Electron", "JavaScript", "Node.js", "Desktop API", "Pomodoro Timer", "System Daemon"],
+        tech: ["Electron", "React", "JavaScript"],
         isDesktop: true,
         liveUrl: null,
-        repoUrl: null,
-        statusBadge: "Desktop App · In Development",
-        statusBg: "#fce7f3",
-        statusColor: "#9d174d"
+        repoUrl: "https://github.com/rajuyadav03/focus-well"
     }
 };
 
@@ -1187,7 +1123,7 @@ function openProjectModal(projectId, triggerEl) {
     if (project.liveUrl) {
         actionButtonsHtml += `
             <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-project-action btn-project-live" style="padding: 0.85rem 1.5rem; font-size: 1rem;">
-                <i class="fas fa-external-link-alt"></i> Open Live Demo
+                <i class="fas fa-external-link-alt"></i> ${project.liveLabel || 'Open Live Demo'}
             </a>
         `;
     } else if (project.isDesktop && project.repoUrl) {
@@ -1207,7 +1143,7 @@ function openProjectModal(projectId, triggerEl) {
     } else if (project.statusBadge) {
         actionButtonsHtml += `
             <span class="btn-project-action" style="padding: 0.85rem 1.5rem; font-size: 1rem; background: ${project.statusBg || '#fff3bf'}; color: ${project.statusColor || '#744210'}; cursor: default; font-weight: 700; border: var(--border-width) solid var(--border);">
-                <i class="fas fa-hourglass-half"></i> ${project.statusBadge}
+                <i class="fas ${project.statusIcon || 'fa-hourglass-half'}"></i> ${project.statusBadge}
             </span>
         `;
     }
@@ -1216,10 +1152,10 @@ function openProjectModal(projectId, triggerEl) {
         <h3 class="modal-project-title">${project.title}</h3>
         <p class="modal-project-tagline">${project.tagline}</p>
 
-        <h4 class="modal-section-heading"><i class="fas fa-layer-group"></i> Architecture & Overview</h4>
+        <h4 class="modal-section-heading"><i class="fas fa-layer-group"></i> Overview</h4>
         <p style="line-height: 1.6; margin-bottom: 1.25rem;">${project.overview}</p>
 
-        <h4 class="modal-section-heading"><i class="fas fa-check-circle"></i> Key Achievements & Implementation</h4>
+        <h4 class="modal-section-heading"><i class="fas fa-check-circle"></i> Details</h4>
         <ul class="modal-bullets">
             ${project.highlights.map(h => `<li>${h}</li>`).join('')}
         </ul>
@@ -1282,7 +1218,7 @@ const paletteCommands = [
     { title: "About", subtitle: "View credentials and biography", icon: "fa-user", action: () => scrollToSection('#about'), shortcut: "A" },
     { title: "Journey & Timeline", subtitle: "Experience & internships map", icon: "fa-map-marked-alt", action: () => scrollToSection('#experience'), shortcut: "J" },
     { title: "Skills Grid", subtitle: "Tech stack, languages & frameworks", icon: "fa-tools", action: () => scrollToSection('#skills'), shortcut: "S" },
-    { title: "Projects Showcase", subtitle: "8 live production platforms & 15 total", icon: "fa-rocket", action: () => scrollToSection('#projects'), shortcut: "P" },
+    { title: "Projects Showcase", subtitle: "8 live websites, 11 projects", icon: "fa-rocket", action: () => scrollToSection('#projects'), shortcut: "P" },
     { title: "Education & Certifications", subtitle: "B.E. ECS, IIT Bombay NEC, Code Unnati", icon: "fa-graduation-cap", action: () => scrollToSection('#education'), shortcut: "E" },
     { title: "Research & Publications", subtitle: "EduSpace research paper in IJCRT (April 2026)", icon: "fa-book-open", action: () => scrollToSection('#publications'), shortcut: "U" },
     { title: "Read EduSpace Paper (PDF)", subtitle: "IJCRT2604579.pdf (External Link)", icon: "fa-file-pdf", action: () => window.open('https://ijcrt.org/papers/IJCRT2604579.pdf', '_blank'), shortcut: "B" },
